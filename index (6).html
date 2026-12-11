@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DocuForge — All-in-One Productivity & PDF Studio</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <!-- Client-side PDF & Unicode Rendering Libraries -->
+  <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-badge">DF</span>
+        <div>
+          <h1>DocuForge Studio</h1>
+          <p class="subtitle">100% Client-Side PDF, CV & Invoice Suite (All Languages)</p>
+        </div>
+      </div>
+      <div class="header-meta">
+        <span class="privacy-pill">🔒 Offline & Private</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-layout">
+    <aside class="sidebar">
+      <div class="sidebar-title">TOOLS & MODULES</div>
+      <nav id="tool-nav" class="tool-nav"></nav>
+      <div class="sidebar-footer">
+        <p>Modular Architecture v1.1</p>
+        <small>Unicode Ready (বাংলা, العربية, English)</small>
+      </div>
+    </aside>
+
+    <section class="workspace">
+      <div id="workspace-header" class="workspace-header"></div>
+      <div id="workspace-body" class="workspace-body"></div>
+    </section>
+  </main>
+
+  <script src="tools.config.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
